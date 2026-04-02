@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\OOP_dz\\OopHomework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EECE068-D946-4DC2-9811-D24B39C6F0E4}|OopHomework\\OopHomework.csproj|c:\\users\\admin\\desktop\\oop_dz\\oophomework\\oophomework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EECE068-D946-4DC2-9811-D24B39C6F0E4}|OopHomework\\OopHomework.csproj|solutionrelative:oophomework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\OOP_dz\\OopHomework\\OopHomework\\Program.cs",
+              "RelativeDocumentMoniker": "OopHomework\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\OOP_dz\\OopHomework\\OopHomework\\Program.cs",
+              "RelativeToolTip": "OopHomework\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswB0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T15:21:49.445Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
