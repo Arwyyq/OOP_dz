@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\bin\Debug\net10.0\OopHomework.exe
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\bin\Debug\net10.0\OopHomework.deps.json
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\bin\Debug\net10.0\OopHomework.runtimeconfig.json
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\bin\Debug\net10.0\OopHomework.dll
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\bin\Debug\net10.0\OopHomework.pdb
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.AssemblyInfo.cs
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.sourcelink.json
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.dll
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\refint\OopHomework.dll
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.pdb
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\OopHomework.genruntimeconfig.cache
+C:\Users\Admin\Desktop\OOP_dz\OopHomework\OopHomework\obj\Debug\net10.0\ref\OopHomework.dll
